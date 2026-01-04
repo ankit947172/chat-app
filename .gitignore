@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Environment variables (Security risk if uploaded)
+.env
+
+# Build outputs
+dist/
+build/
